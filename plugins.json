@@ -897,7 +897,7 @@
         "fileHash": "sha256-10463aa366e47715abf892c0da4e616df9c891cb94d933a3aa8289fa437b80d1"
     },
     {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
+        "url": "https://raw.githubusercontent.com/Rajanhub/cloudstream-all-new/builds/IStreamFlare.cs3",
         "status": 1,
         "version": 11,
         "name": "IStreamFlare",
@@ -919,7 +919,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamflare.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b86a01d20ada8c3afc260b4d91f85629b01f5060573fe9c536bed00b52aef3ff"
+        "fileHash": "sha256-8453d6de8e92cf840fc7ff40908717c5275fe32e6fd800b86f9cf68ce75a344b"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",

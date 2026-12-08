@@ -259,7 +259,7 @@
         "fileHash": "sha256-49ed222af9277924ad7cca7584011556cb0651dadb64083ccc0811b4c578d2f1"
     },
     {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
+        "url": "https://raw.githubusercontent.com/Rajanhub/cloudstream-all-new/builds/Animesalt.cs3",
         "status": 1,
         "version": 18,
         "name": "Animesalt",
@@ -278,7 +278,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.ac&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-9bd8885bf9deeed8a7a6a0844cfec67bcc16d3730c1d67446f2922df386cba9f"
+        "fileHash": "sha256-0bb70084c804847873c200de4fa4547e21dc1fc8ba326f785220c51d55f29c81"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",

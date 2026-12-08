@@ -1419,7 +1419,7 @@
         "fileHash": "sha256-0694ece6d83cf6ec4085cb6fa95943d7ba3bb4546f1edcbc663c2306caa910ac"
     },
     {
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
+        "url": "https://raw.githubusercontent.com/Rajanhub/cloudstream-all-new/builds/Piratexplay.cs3",
         "status": 1,
         "version": 6,
         "name": "Piratexplay",
@@ -1438,7 +1438,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/piratexplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6efb052fef611ba8bf3265e12c5cbd60fa408fb2c3f6eb8846c65d686eda21e5"
+        "fileHash": "sha256-f23caf070afe963a1656007dd85cc27bda4b43313290227e97ef22b52dffd929"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",

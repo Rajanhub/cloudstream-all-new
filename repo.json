@@ -4,6 +4,6 @@
     "description": "Phisher Repository",
     "manifestVersion": 1,
     "pluginLists": [
-      "https://raw.githubusercontent.com/Rajanhub/cloudstream-all-new/refs/heads/builds/repo.json"
+      "https://raw.githubusercontent.com/Rajanhub/cloudstream-all-new/refs/heads/builds/plugins.json"
     ]
 }
